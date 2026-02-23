@@ -1,0 +1,26 @@
+# Generated assessment artifacts
+Artifacts_*/
+Assessment_Report.html
+Executive_Brief.html
+artifact_manifest.json
+
+# Tool output drops
+nikto_https_*.txt
+nmap_*.txt
+scan_issues.json
+coverage.json
+findings*.json
+findings*.csv
+findings*.sarif
+
+# Archives / local output
+*.zip
+*.log
+*.tmp
+*.bak
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

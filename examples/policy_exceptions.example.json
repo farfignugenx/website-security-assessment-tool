@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "id": "accepted-low-server-header",
+      "action": "accept",
+      "reason": "Documented compensating controls and approved risk acceptance.",
+      "expires": "2026-12-31",
+      "match": {
+        "type": "web.info_disclosure.header.server",
+        "risk": "Low"
+      }
+    },
+    {
+      "id": "suppress-staging-known-finding",
+      "action": "suppress",
+      "reason": "Known staging endpoint; remediation scheduled in migration window.",
+      "expires": "2026-09-30",
+      "match": {
+        "title_regex": "Staging|Dev/Staging",
+        "phase_regex": "Phase 5|Phase 9"
+      }
+    }
+  ]
+}
+

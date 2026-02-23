@@ -1,0 +1,19 @@
+{
+  "catalog": {
+    "dns.spf.missing": {
+      "Owner": "Messaging Team",
+      "Effort": "S (hours)",
+      "Retest": "nslookup -type=txt {{Domain}}"
+    },
+    "web.header.missing.csp": {
+      "PlainEnglish": "Browser content restrictions are not configured (CSP is missing).",
+      "Impact": "Increases risk from script injection and third-party script compromise.",
+      "Owner": "Application Engineering"
+    },
+    "net.ssh.exposed": {
+      "Owner": "Network Engineering",
+      "Retest": "nmap -Pn -p 22 {{Domain}}"
+    }
+  }
+}
+

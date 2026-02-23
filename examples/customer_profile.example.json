@@ -1,0 +1,19 @@
+{
+  "CompanyName": "Example Customer",
+  "ReportTitle": "Website Security Assessment",
+  "PlainSummaryTitle": "Executive Summary (Plain English)",
+  "TechnicalSummaryTitle": "Technical Summary (Implementation Details)",
+  "FooterText": "Prepared for Example Customer by Blue Team Assessment Tool",
+  "Brand": {
+    "PrimaryColor": "#0f172a",
+    "SecondaryColor": "#1e3a5f",
+    "AccentColor": "#38bdf8"
+  },
+  "OwnerAliases": {
+    "DNS/Email Admin": "Messaging Team",
+    "Web/App Team": "Application Engineering",
+    "Infra/Platform Team": "Platform Engineering",
+    "Infra/Network Team": "Network Engineering"
+  }
+}
+

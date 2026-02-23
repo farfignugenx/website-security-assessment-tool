@@ -1,0 +1,27 @@
+<Sysmon schemaversion="4.90">
+  <HashAlgorithms>sha256,imphash</HashAlgorithms>
+  <EventFiltering>
+    <!-- Core process telemetry -->
+    <ProcessCreate onmatch="exclude" />
+    <ProcessTerminate onmatch="exclude" />
+    <ProcessAccess onmatch="exclude" />
+    <CreateRemoteThread onmatch="exclude" />
+
+    <!-- Network and DNS telemetry -->
+    <NetworkConnect onmatch="exclude" />
+    <DnsQuery onmatch="exclude" />
+
+    <!-- Binary/module load telemetry -->
+    <DriverLoad onmatch="exclude" />
+    <ImageLoad onmatch="exclude" />
+
+    <!-- File system telemetry -->
+    <FileCreate onmatch="exclude" />
+    <FileCreateTime onmatch="exclude" />
+
+    <!-- Registry and lateral movement telemetry -->
+    <RegistryEvent onmatch="exclude" />
+    <PipeEvent onmatch="exclude" />
+    <WmiEvent onmatch="exclude" />
+  </EventFiltering>
+</Sysmon>
